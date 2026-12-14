@@ -1,0 +1,386 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+
+    <meta name="viewport"
+          content="width=device-width, initial-scale=1.0">
+
+    <meta name="description"
+          content="Academic profile of Mankala Rajeswara Rao, Lecturer in Physics, Government Degree College, Chodavaram.">
+
+    <title>Mankala Rajeswara Rao | Lecturer in Physics</title>
+
+    <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+
+<!-- HEADER AND NAVIGATION -->
+
+<header>
+    <div class="container navbar">
+
+        <div class="logo">
+            Mankala Rajeswara Rao
+        </div>
+
+        <nav>
+            <a href="#home">Home</a>
+            <a href="#about">About</a>
+            <a href="#research">Research</a>
+            <a href="#teaching">Teaching</a>
+            <a href="#publications">Publications</a>
+            <a href="#contact">Contact</a>
+        </nav>
+
+    </div>
+</header>
+
+
+<!-- HOME SECTION -->
+
+<section id="home" class="hero">
+
+    <div class="container">
+
+        <p class="subtitle">Department of Physics</p>
+
+        <h1>Mankala Rajeswara Rao</h1>
+
+        <h2>Lecturer in Physics</h2>
+
+        <h3>
+            Government Degree College, Chodavaram
+            <br>
+            Anakapalli District, Andhra Pradesh
+        </h3>
+
+        <p class="intro">
+
+            Welcome to my academic profile.
+
+            I am a Lecturer in Physics with an M.Sc. in Pure Physics
+            and State Level Eligibility Test (SLET) qualification.
+
+            My academic activities include undergraduate Physics
+            teaching, research, renewable energy education,
+            digital learning resources and academic development.
+
+        </p>
+
+        <a href="#teaching" class="btn">
+            Explore Teaching Resources
+        </a>
+
+    </div>
+
+</section>
+
+
+<!-- ABOUT SECTION -->
+
+<section id="about" class="section">
+
+    <div class="container">
+
+        <h2>About Me</h2>
+
+        <p>
+            I am Mankala Rajeswara Rao, Lecturer in Physics,
+            Department of Physics, Government Degree College,
+            Chodavaram, Andhra Pradesh.
+        </p>
+
+        <p>
+            I completed my M.Sc. in Pure Physics from
+            Andhra University, Visakhapatnam, in 1995
+            with 65.5% marks.
+        </p>
+
+        <p>
+            I qualified the State Level Eligibility Test
+            (SLET) in Physics in July 1997.
+        </p>
+
+        <div class="cards">
+
+            <div class="card">
+                <h3>Qualification</h3>
+                <p>M.Sc. Pure Physics</p>
+                <p>Andhra University, 1995</p>
+            </div>
+
+            <div class="card">
+                <h3>Eligibility</h3>
+                <p>State Level Eligibility Test</p>
+                <p>Physics, 1997</p>
+            </div>
+
+            <div class="card">
+                <h3>Designation</h3>
+                <p>Lecturer in Physics</p>
+                <p>Government Degree College</p>
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- RESEARCH SECTION -->
+
+<section id="research" class="section alternate">
+
+    <div class="container">
+
+        <h2>Research Profile</h2>
+
+        <p>
+            My research experience includes studies on
+            structural, dielectric and ferroelectric
+            properties of ceramic materials.
+        </p>
+
+        <div class="cards">
+
+            <div class="card">
+                <h3>Structural Studies</h3>
+                <p>
+                    Research on structural properties
+                    of ceramic materials.
+                </p>
+            </div>
+
+            <div class="card">
+                <h3>Dielectric Properties</h3>
+                <p>
+                    Studies related to dielectric
+                    properties of functional materials.
+                </p>
+            </div>
+
+            <div class="card">
+                <h3>Ferroelectric Studies</h3>
+                <p>
+                    Research on ferroelectric
+                    properties of niobate ceramics.
+                </p>
+            </div>
+
+        </div>
+
+        <p class="research-note">
+            The supplied CV records 10 research papers
+            and one authored book chapter.
+        </p>
+
+    </div>
+
+</section>
+
+
+<!-- TEACHING SECTION -->
+
+<section id="teaching" class="section">
+
+    <div class="container">
+
+        <h2>Teaching</h2>
+
+        <p>
+            Undergraduate Physics subjects taught:
+        </p>
+
+        <!-- UPDATE COURSES HERE -->
+
+        <div class="course-grid">
+
+            <div class="course">
+                Mechanics and Properties of Matter
+            </div>
+
+            <div class="course">
+                Waves and Oscillations
+            </div>
+
+            <div class="course">
+                Wave Optics
+            </div>
+
+            <div class="course">
+                Thermodynamics and Radiation Physics
+            </div>
+
+            <div class="course">
+                Electricity, Magnetism and Electronics
+            </div>
+
+            <div class="course">
+                Modern Physics
+            </div>
+
+            <div class="course">
+                Renewable Energy
+            </div>
+
+            <div class="course">
+                Introduction to Mathematical Methods
+            </div>
+
+            <div class="course">
+                Electricity and Magnetism
+            </div>
+
+            <div class="course">
+                Electronic Instrumentation
+            </div>
+
+        </div>
+
+
+        <h3 class="subheading">
+            Teaching and Learning Innovations
+        </h3>
+
+        <ul>
+            <li>ICT-based teaching and learning</li>
+            <li>Virtual laboratories</li>
+            <li>Field visits and student surveys</li>
+            <li>Student study projects</li>
+            <li>PG entrance coaching classes</li>
+            <li>Distribution of free study material</li>
+        </ul>
+
+    </div>
+
+</section>
+
+
+<!-- PUBLICATIONS SECTION -->
+
+<section id="publications" class="section alternate">
+
+    <div class="container">
+
+        <h2>Selected Publications</h2>
+
+        <!-- UPDATE PUBLICATIONS HERE -->
+
+        <div class="publication">
+
+            <h3>
+                1. Structure and Dielectric Properties of BSKNN
+            </h3>
+
+            <p>
+                K. Sambasiva Rao, M. Rajeswara Rao,
+                P. Viswarupachary and T. N. V. K. V. Prasad
+            </p>
+
+            <p>
+                Solid State Physics Labs, Department of Physics,
+                Andhra University, Visakhapatnam-530 003, India
+            </p>
+
+        </div>
+
+
+        <div class="publication">
+
+            <h3>
+                2. Preparation and Ferroelectric Studies on
+                Strontium Barium Sodium Niobate Ceramics
+            </h3>
+
+            <p>
+                K. Sambasiva Rao, T. N. V. K. V. Prasad,
+                P. Viswarupa Chary and M. Rajeswara Rao
+            </p>
+
+            <p>
+                Solid State Physics Labs, Department of Physics,
+                Andhra University, Visakhapatnam - 530 003, India
+            </p>
+
+        </div>
+
+
+        <div class="publication">
+
+            <h3>
+                3. Structural and dielectric studies on
+                lanthanum modified Ba2LiNb5O15
+            </h3>
+
+            <p>
+                K Sambasiva Rao, K Koteswara Rao,
+                T N V K V Prasad and M Rajeswara Rao
+            </p>
+
+            <p>
+                Solid State Physics Laboratory,
+                Department of Physics,
+                Andhra University, Visakhapatnam-530 003, India
+            </p>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- CONTACT SECTION -->
+
+<section id="contact" class="section">
+
+    <div class="container">
+
+        <h2>Contact</h2>
+
+        <p>
+            Department of Physics
+        </p>
+
+        <p>
+            Government Degree College, Chodavaram
+        </p>
+
+        <p>
+            Anakapalli District,
+            Andhra Pradesh, India
+        </p>
+
+        <p>
+            Professional contact details can be
+            published here after approval.
+        </p>
+
+    </div>
+
+</section>
+
+
+<!-- FOOTER -->
+
+<footer>
+
+    <p>
+        © 2026 Mankala Rajeswara Rao |
+        Lecturer in Physics
+    </p>
+
+    <p>
+        Department of Physics |
+        Government Degree College, Chodavaram
+    </p>
+
+</footer>
+
+</body>
+
+</html>
